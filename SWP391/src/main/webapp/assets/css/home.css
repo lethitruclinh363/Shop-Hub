@@ -1,0 +1,94 @@
+.hero-banner {
+    background: linear-gradient(135deg, #312e81, #7c3aed);
+    color: #fff;
+    border-radius: 1rem;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(49, 46, 129, 0.3);
+}
+
+.hero-banner::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 10%, transparent 10.5%),
+                radial-gradient(circle, rgba(255, 255, 255, 0.1) 10%, transparent 10.5%);
+    background-size: 40px 40px;
+    background-position: 0 0, 20px 20px;
+    opacity: 0.6;
+}
+
+.hero-banner h1 {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: #ffeb3b;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.product-name {
+    font-size: 0.95rem;
+    font-weight: 600;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    min-height: 2.4rem;
+}
+
+.product-price {
+    color: #4f46e5;
+    font-weight: 700;
+}
+
+.product-price-old {
+    font-size: 0.8rem;
+    color: #9ca3af;
+    text-decoration: line-through;
+}
+
+.product-short {
+    font-size: 0.85rem;
+    color: #4b5563;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    min-height: 2.2rem;
+}
+
+.brand-logo {
+    font-size: 1.8rem;
+    font-weight: 900;
+    letter-spacing: -0.5px;
+    color: #fff;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+    display: flex;
+    align-items: center;
+}
+
+.hover-shadow:hover {
+    box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .15) !important;
+    background-color: #fff !important;
+    transition: all 0.2s;
+}
+
+#megaMenuTabs .list-group-item.active {
+    background-color: #f8f9fa;
+    color: #0d6efd;
+    border-color: transparent;
+    font-weight: bold;
+}
+
+#megaMenuTabs .list-group-item {
+    border: none;
+    padding: 0.75rem 1rem;
+}
+
+#megaMenuTabs .list-group-item:hover {
+    background-color: #f1f3f5;
+    color: #0d6efd;
+}
+
